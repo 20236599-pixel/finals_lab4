@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <!-- Bootstrap 4.5.2 CDN Link -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <style>
+    
+         
+    /* General Body Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #d3baa1;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        
+        /* Heading Styles */
+        h1 {
+            font-size: 2.5rem;
+            color: #6f4f1a;  /* Coffee color */
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        p.text-muted {
+            font-size: 1.2rem;
+            color: #888;
+            margin-bottom: 50px;
+        }
+        
+        /* Card Section - Product Showcase */
+        .card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 2px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px); /* Hover effect */
+        }
+        
+        .card-img-top {
+            border-bottom: 2px solid #f8f9fa; /* Bottom border between image and body */
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .card-img-top:hover {
+            transform: scale(1.05); /* Slight zoom effect on image */
+        }
+        
+        /* Card Body */
+        .card-body {
+            background-color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #6f4f1a;
+        }
+        
+        .card-text {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        /* Button Styles */
+        .btn-primary {
+            background-color: #6f4f1a;  /* Coffee color */
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            border-radius: 5px;
+            transition: background-color 0.3s ease-in-out;
+        }
+        
+        .btn-primary:hover {
+            background-color: #4e3b1f;  /* Darker coffee color on hover */
+            cursor: pointer;
+        }
+        
+        /* Footer Styles */
+        footer {
+            background-color: #6f4f1a;
+            color: white;
+            padding: 20px;
+            font-size: 1rem;
+        }
+        
+        footer p {
+            margin: 0;
+            text-align: center;
+        }
+        
+        /* Responsive Media Queries */
+        @media (max-width: 768px) {
+            .card-body {
+                padding: 15px;
+            }
+        
+            h1 {
+                font-size: 2rem;
+            }
+        
+            p.text-muted {
+                font-size: 1rem;
+            }
+        
+            .btn-primary {
+                font-size: 0.9rem;
+                padding: 8px 16px;
+            }
+        }
+        /* Ensure all product images have the same size */
+            .card-img-top {
+                height: 250px;
+                object-fit: cover; 
+                width: 100%;}
+
+        </style>
+</head>
+<body>
+
+
+    <!-- Main Container for Heading -->
+    <div class="container mt-5">
+        <h1 class="text-center">Welcome to KJ Coffee Spot</h1>
+        <p class="text-center text-muted">The best coffee in town, brewed just for you.</p>
+    </div>
+
+    <!-- Coffee Product Showcase Section -->
+    <div class="container mt-4">
+        <div class="row">
+            <!-- Coffee Product 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="coffee 1.cms" class="card-img-top" alt="Espresso">
+                    <div class="card-body">
+                        <h5 class="card-title">Espresso</h5>
+                        <p class="card-text">A classic shot of rich, full-flavored espresso to get you started.</p>
+                        <a href="#" class="btn btn-primary">Order Now</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Coffee Product 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="coffee 3.webp" class="card-img-top" alt="Latte">
+                    <div class="card-body">
+                        <h5 class="card-title">Latte</h5>
+                        <p class="card-text">A smooth, creamy latte made with espresso and steamed milk.</p>
+                        <a href="#" class="btn btn-primary">Order Now</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Coffee Product 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="coffee 2.jpeg" class="card-img-top" alt="Cold Brew">
+                    <div class="card-body">
+                        <h5 class="card-title">Cold Brew</h5>
+                        <p class="card-text">A refreshing cold brew, perfect for hot days or an afternoon pick-me-up.</p>
+                        <a href="#" class="btn btn-primary">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <!-- Footer Section -->
+    <footer class="text-center mt-5">
+        <p>&copy; 2025 The Coffee Spot. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+
